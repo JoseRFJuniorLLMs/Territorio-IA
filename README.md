@@ -2,9 +2,17 @@
 
 Sistema da **Prefeitura Digital de Eirunepé** (catálogo de sistemas municipais).
 
-**Status:** documentação inicial — sem código, sem implantação, sem alegação de validação com a Prefeitura.
+**Status:** sistema feito — um dos 12 sistemas novos da plataforma (`plataforma/sistemas` do SIAFIC-IA), rota `/territorio` no painel único. Este repositório guarda só a documentação pública; o código fica no repositório da plataforma. Sem alegação de contratação ou validação formal com a Prefeitura.
 
-> **Implementação futura por outra IA após validação de escopo.** Este repositório nasce documental: especificação conceitual e funcional para orientar a implementação posterior. Não contém código de produção.
+## Estado atual (01/01/2027)
+
+- **Onde vive:** é um dos 12 sistemas novos da plataforma, em `plataforma/sistemas` do SIAFIC-IA — comunidades e localidades. Abre pelo painel único, na rota `/territorio`, com um login para todos os 12.
+- **Pilha de verdade:** FastAPI, PostgreSQL (banco `prefeitura`, um esquema por sistema, com usuário próprio que só grava no seu) e React com o visual do EscolaIA, BRASMASTER no rodapé.
+- **O que já funciona:** cadastros, situações, regras, indicadores e relatórios da área; perfis consulta, operador e gestor (quem registra não aprova); auditoria; nada é apagado, só arquivado com motivo.
+- **O que ainda é plano:** conferir as regras com a secretaria responsável, ligar as integrações oficiais e o aplicativo de campo sem internet. A lista de módulos desta documentação é o escopo de referência — nem tudo está necessariamente implantado.
+- **Demonstração:** pelo painel único da plataforma, com dados fictícios (acesso interno; nenhum endereço público é publicado neste repositório).
+
+> **O sistema já existe:** um dos 12 sistemas novos da plataforma (`plataforma/sistemas` do SIAFIC-IA), rota `/territorio` no painel único. Este repositório é a documentação pública dele; o código não é copiado para cá.
 
 ## Objetivo
 
@@ -50,7 +58,7 @@ a definir na validação de escopo (candidatos: tempo de atendimento, pendência
 - **IA responsável:** IA como apoio à classificação, busca, extração e elaboração de minutas; decisões administrativas permanecem sob responsabilidade de agentes públicos.
 - **Acessibilidade:** interfaces responsivas, linguagem clara e compatibilidade com tecnologias assistivas.
 
-## Dependências e decisões antes de implementar
+## Dependências e decisões antes de implantar oficialmente
 
 - Levantar sistemas já utilizados pela Prefeitura e contratos vigentes.
 - Confirmar competências, fluxos, legislação municipal e responsáveis por cada processo.
@@ -73,7 +81,7 @@ a definir na validação de escopo (candidatos: tempo de atendimento, pendência
 
 ## Limites
 
-Proposta conceitual. Não afirma que o sistema já existe, que foi contratado ou que atende a requisitos legais específicos de Eirunepé. Regras de negócio, legislação, integrações, custos e cronogramas dependem de levantamento e validação formal. Não substitui estudo técnico preliminar, termo de referência, análise jurídica, avaliação de impacto à proteção de dados ou processo de contratação pública.
+A documentação descreve um sistema/área existente na plataforma BRASMASTER. Não afirma contratação, implantação oficial na Prefeitura nem atendimento a requisitos legais específicos de Eirunepé. Regras de negócio, legislação, integrações, custos e cronogramas dependem de levantamento e validação formal. Não substitui estudo técnico preliminar, termo de referência, análise jurídica, avaliação de impacto à proteção de dados ou processo de contratação pública.
 
 ---
 
